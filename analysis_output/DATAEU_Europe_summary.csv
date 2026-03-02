@@ -1,0 +1,18 @@
+Metric,Value
+Dataset Name,DATAEU_Europe
+Total Images,100
+Total Annotations,100
+Matched Images,100
+Missing Images,0
+Imbalance Ratio,4.000
+Skewness,-0.213
+Kurtosis,-1.716
+Mean Width,2240.0
+Mean Height,1488.0
+Mean Aspect Ratio,1.505
+Mean Brightness,37.22
+Std Brightness,6.20
+Class 0 Count,32
+Class 1 Count,13
+Class 2 Count,11
+Class 3 Count,44

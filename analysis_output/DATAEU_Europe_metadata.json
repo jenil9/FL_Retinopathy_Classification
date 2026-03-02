@@ -1,0 +1,48 @@
+{
+  "dataset_name": "DATAEU_Europe",
+  "total_images": 100,
+  "total_annotations": 100,
+  "matched_images": 100,
+  "missing_images": 0,
+  "class_distribution": {
+    "3": 44,
+    "0": 32,
+    "1": 13,
+    "2": 11
+  },
+  "class_percentages": {
+    "3": 44.0,
+    "0": 32.0,
+    "1": 13.0,
+    "2": 11.0
+  },
+  "imbalance_ratio": 4.0,
+  "skewness": -0.2134478881323845,
+  "kurtosis": -1.7157172078578742,
+  "image_statistics": {
+    "mean_width": 2240.0,
+    "mean_height": 1488.0,
+    "std_width": 0.0,
+    "std_height": 0.0,
+    "min_width": 2240,
+    "max_width": 2240,
+    "min_height": 1488,
+    "max_height": 1488,
+    "mean_aspect_ratio": 1.5053763440860215,
+    "std_aspect_ratio": 0.0
+  },
+  "brightness_statistics": {
+    "mean_brightness": 37.21622582745295,
+    "std_brightness": 6.199695371801832,
+    "median_brightness": 36.401858618951614,
+    "min_brightness": 22.07008088517665,
+    "max_brightness": 54.41805755568356
+  },
+  "configuration": {
+    "images_path": "datasets/DATAEU/Base11",
+    "labels_path": "datasets/DATAEU/Base11/Annotation_Base11.xls",
+    "image_column": "Image name",
+    "label_column": "Retinopathy grade",
+    "image_extension": ".tif"
+  }
+}

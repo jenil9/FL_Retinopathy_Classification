@@ -1,0 +1,108 @@
+============================================================
+DATASET STRUCTURE REPORT
+Root: /Users/jenilbuha/Desktop/sem6/FL/FL_ASSIGNMENT/datasets
+============================================================
+
+--- 1. FOLDER TREE (depth 3) ---
+
+/Users/jenilbuha/Desktop/sem6/FL/FL_ASSIGNMENT/datasets/
+  B. Disease Grading/
+  DATAEU/
+    Base11/
+    1. Original Images/
+    2. Groundtruths/
+      a. Training Set/
+      b. Testing Set/
+
+--- 2. ANNOTATION FILES (CSV / XLS / XLSX) ---
+
+  B. Disease Grading/2. Groundtruths/a. IDRiD_Disease Grading_Training Labels.csv
+  B. Disease Grading/2. Groundtruths/b. IDRiD_Disease Grading_Testing Labels.csv
+  DATAEU/Annotation_Base11.xls
+  DATAEU/Base11/Annotation_Base11.xls
+
+--- 3–5, 8–9. COLUMNS, FIRST 5 ROWS, LABEL COLUMNS, UNIQUE LABELS ---
+
+
+>>> B. Disease Grading/2. Groundtruths/a. IDRiD_Disease Grading_Training Labels.csv
+  Columns: ['Image name', 'Retinopathy grade', 'Risk of macular edema ', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6', 'Unnamed: 7', 'Unnamed: 8', 'Unnamed: 9', 'Unnamed: 10', 'Unnamed: 11']
+  First 5 rows:
+  Image name  Retinopathy grade  Risk of macular edema   Unnamed: 3  Unnamed: 4  Unnamed: 5  Unnamed: 6  Unnamed: 7  Unnamed: 8  Unnamed: 9  Unnamed: 10 Unnamed: 11
+0  IDRiD_001                  3                       2         NaN         NaN         NaN         NaN         NaN         NaN         NaN          NaN         NaN
+1  IDRiD_002                  3                       2         NaN         NaN         NaN         NaN         NaN         NaN         NaN          NaN         NaN
+2  IDRiD_003                  2                       2         NaN         NaN         NaN         NaN         NaN         NaN         NaN          NaN         NaN
+3  IDRiD_004                  3                       2         NaN         NaN         NaN         NaN         NaN         NaN         NaN          NaN         NaN
+4  IDRiD_005                  4                       0         NaN         NaN         NaN         NaN         NaN         NaN         NaN          NaN         NaN
+  Detected label/class columns: ['Image name', 'Unnamed: 3', 'Unnamed: 4', 'Unnamed: 5', 'Unnamed: 6']
+    Unique values in 'Image name': ['IDRiD_001', 'IDRiD_002', 'IDRiD_003', 'IDRiD_004', 'IDRiD_005', 'IDRiD_006', 'IDRiD_007', 'IDRiD_008', 'IDRiD_009', 'IDRiD_010', 'IDRiD_011', 'IDRiD_012', 'IDRiD_013', 'IDRiD_014', 'IDRiD_015', 'IDRiD_016', 'IDRiD_017', 'IDRiD_018', 'IDRiD_019', 'IDRiD_020', 'IDRiD_021', 'IDRiD_022', 'IDRiD_023', 'IDRiD_024', 'IDRiD_025', 'IDRiD_026', 'IDRiD_027', 'IDRiD_028', 'IDRiD_029', 'IDRiD_030', 'IDRiD_031', 'IDRiD_032', 'IDRiD_033', 'IDRiD_034', 'IDRiD_035', 'IDRiD_036', 'IDRiD_037', 'IDRiD_038', 'IDRiD_039', 'IDRiD_040', 'IDRiD_041', 'IDRiD_042', 'IDRiD_043', 'IDRiD_044', 'IDRiD_045', 'IDRiD_046', 'IDRiD_047', 'IDRiD_048', 'IDRiD_049', 'IDRiD_050']
+    ... and 363 more
+    Unique values in 'Unnamed: 3': []
+    Unique values in 'Unnamed: 4': []
+    Unique values in 'Unnamed: 5': []
+    Unique values in 'Unnamed: 6': []
+
+>>> B. Disease Grading/2. Groundtruths/b. IDRiD_Disease Grading_Testing Labels.csv
+  Columns: ['Image name', 'Retinopathy grade', 'Risk of macular edema ']
+  First 5 rows:
+  Image name  Retinopathy grade  Risk of macular edema 
+0  IDRiD_001                  4                       0
+1  IDRiD_002                  4                       1
+2  IDRiD_003                  4                       0
+3  IDRiD_004                  4                       0
+4  IDRiD_005                  4                       1
+  Detected label/class columns: ['Image name']
+    Unique values in 'Image name': ['IDRiD_001', 'IDRiD_002', 'IDRiD_003', 'IDRiD_004', 'IDRiD_005', 'IDRiD_006', 'IDRiD_007', 'IDRiD_008', 'IDRiD_009', 'IDRiD_010', 'IDRiD_011', 'IDRiD_012', 'IDRiD_013', 'IDRiD_014', 'IDRiD_015', 'IDRiD_016', 'IDRiD_017', 'IDRiD_018', 'IDRiD_019', 'IDRiD_020', 'IDRiD_021', 'IDRiD_022', 'IDRiD_023', 'IDRiD_024', 'IDRiD_025', 'IDRiD_026', 'IDRiD_027', 'IDRiD_028', 'IDRiD_029', 'IDRiD_030', 'IDRiD_031', 'IDRiD_032', 'IDRiD_033', 'IDRiD_034', 'IDRiD_035', 'IDRiD_036', 'IDRiD_037', 'IDRiD_038', 'IDRiD_039', 'IDRiD_040', 'IDRiD_041', 'IDRiD_042', 'IDRiD_043', 'IDRiD_044', 'IDRiD_045', 'IDRiD_046', 'IDRiD_047', 'IDRiD_048', 'IDRiD_049', 'IDRiD_050']
+    ... and 53 more
+
+>>> DATAEU/Annotation_Base11.xls
+  Columns: ['Image name', 'Ophthalmologic department', 'Retinopathy grade', 'Risk of macular edema ']
+  First 5 rows:
+                   Image name           Ophthalmologic department  Retinopathy grade  Risk of macular edema 
+0  20051019_38557_0100_PP.tif  Service Ophtalmologie Lariboisière                  3                       1
+1  20051020_43808_0100_PP.tif  Service Ophtalmologie Lariboisière                  0                       0
+2  20051020_43832_0100_PP.tif  Service Ophtalmologie Lariboisière                  1                       0
+3  20051020_43882_0100_PP.tif  Service Ophtalmologie Lariboisière                  2                       0
+4  20051020_43906_0100_PP.tif  Service Ophtalmologie Lariboisière                  3                       2
+  Detected label/class columns: ['Image name']
+    Unique values in 'Image name': ['20051019_38557_0100_PP.tif', '20051020_43808_0100_PP.tif', '20051020_43832_0100_PP.tif', '20051020_43882_0100_PP.tif', '20051020_43906_0100_PP.tif', '20051020_44261_0100_PP.tif', '20051020_44284_0100_PP.tif', '20051020_44338_0100_PP.tif', '20051020_44349_0100_PP.tif', '20051020_44400_0100_PP.tif', '20051020_44431_0100_PP.tif', '20051020_44598_0100_PP.tif', '20051020_44636_0100_PP.tif', '20051020_44692_0100_PP.tif', '20051020_44714_0100_PP.tif', '20051020_44762_0100_PP.tif', '20051020_44782_0100_PP.tif', '20051020_44843_0100_PP.tif', '20051020_44901_0100_PP.tif', '20051020_44923_0100_PP.tif', '20051020_44982_0100_PP.tif', '20051020_45004_0100_PP.tif', '20051020_45050_0100_PP.tif', '20051020_45068_0100_PP.tif', '20051020_45110_0100_PP.tif', '20051020_45137_0100_PP.tif', '20051020_52801_0100_PP.tif', '20051020_53062_0100_PP.tif', '20051020_53178_0100_PP.tif', '20051020_53997_0100_PP.tif', '20051020_54209_0100_PP.tif', '20051020_55346_0100_PP.tif', '20051020_55701_0100_PP.tif', '20051020_56592_0100_PP.tif', '20051020_56791_0100_PP.tif', '20051020_57157_0100_PP.tif', '20051020_57566_0100_PP.tif', '20051020_57622_0100_PP.tif', '20051020_57761_0100_PP.tif', '20051020_57844_0100_PP.tif', '20051020_57967_0100_PP.tif', '20051020_58065_0100_PP.tif', '20051020_58214_0100_PP.tif', '20051020_58276_0100_PP.tif', '20051020_61557_0100_PP.tif', '20051020_61757_0100_PP.tif', '20051020_61804_0100_PP.tif', '20051020_61907_0100_PP.tif', '20051020_61998_0100_PP.tif', '20051020_62014_0100_PP.tif']
+    ... and 50 more
+
+>>> DATAEU/Base11/Annotation_Base11.xls
+  Columns: ['Image name', 'Ophthalmologic department', 'Retinopathy grade', 'Risk of macular edema ']
+  First 5 rows:
+                   Image name           Ophthalmologic department  Retinopathy grade  Risk of macular edema 
+0  20051019_38557_0100_PP.tif  Service Ophtalmologie Lariboisière                  3                       1
+1  20051020_43808_0100_PP.tif  Service Ophtalmologie Lariboisière                  0                       0
+2  20051020_43832_0100_PP.tif  Service Ophtalmologie Lariboisière                  1                       0
+3  20051020_43882_0100_PP.tif  Service Ophtalmologie Lariboisière                  2                       0
+4  20051020_43906_0100_PP.tif  Service Ophtalmologie Lariboisière                  3                       2
+  Detected label/class columns: ['Image name']
+    Unique values in 'Image name': ['20051019_38557_0100_PP.tif', '20051020_43808_0100_PP.tif', '20051020_43832_0100_PP.tif', '20051020_43882_0100_PP.tif', '20051020_43906_0100_PP.tif', '20051020_44261_0100_PP.tif', '20051020_44284_0100_PP.tif', '20051020_44338_0100_PP.tif', '20051020_44349_0100_PP.tif', '20051020_44400_0100_PP.tif', '20051020_44431_0100_PP.tif', '20051020_44598_0100_PP.tif', '20051020_44636_0100_PP.tif', '20051020_44692_0100_PP.tif', '20051020_44714_0100_PP.tif', '20051020_44762_0100_PP.tif', '20051020_44782_0100_PP.tif', '20051020_44843_0100_PP.tif', '20051020_44901_0100_PP.tif', '20051020_44923_0100_PP.tif', '20051020_44982_0100_PP.tif', '20051020_45004_0100_PP.tif', '20051020_45050_0100_PP.tif', '20051020_45068_0100_PP.tif', '20051020_45110_0100_PP.tif', '20051020_45137_0100_PP.tif', '20051020_52801_0100_PP.tif', '20051020_53062_0100_PP.tif', '20051020_53178_0100_PP.tif', '20051020_53997_0100_PP.tif', '20051020_54209_0100_PP.tif', '20051020_55346_0100_PP.tif', '20051020_55701_0100_PP.tif', '20051020_56592_0100_PP.tif', '20051020_56791_0100_PP.tif', '20051020_57157_0100_PP.tif', '20051020_57566_0100_PP.tif', '20051020_57622_0100_PP.tif', '20051020_57761_0100_PP.tif', '20051020_57844_0100_PP.tif', '20051020_57967_0100_PP.tif', '20051020_58065_0100_PP.tif', '20051020_58214_0100_PP.tif', '20051020_58276_0100_PP.tif', '20051020_61557_0100_PP.tif', '20051020_61757_0100_PP.tif', '20051020_61804_0100_PP.tif', '20051020_61907_0100_PP.tif', '20051020_61998_0100_PP.tif', '20051020_62014_0100_PP.tif']
+    ... and 50 more
+
+--- 5. IMAGE FILE COUNT PER FOLDER (.jpg, .png, .jpeg) ---
+
+  B. Disease Grading/1. Original Images/a. Training Set: 413
+  B. Disease Grading/1. Original Images/b. Testing Set: 103
+
+--- 6. EXAMPLE IMAGE FILENAME PATTERNS ---
+
+  B. Disease Grading/1. Original Images/a. Training Set:
+    IDRiD_001.jpg
+    IDRiD_002.jpg
+    IDRiD_003.jpg
+    IDRiD_004.jpg
+    IDRiD_005.jpg
+  B. Disease Grading/1. Original Images/b. Testing Set:
+    IDRiD_001.jpg
+    IDRiD_002.jpg
+    IDRiD_003.jpg
+    IDRiD_004.jpg
+    IDRiD_005.jpg
+
+--- 7. IMAGE NAMES VS ANNOTATION ENTRIES ---
+
+  [B. Disease Grading/2. Groundtruths/a. IDRiD_Disease Grading_Training Labels.csv] Image column: 'Image name' | References: 413 | Matched: 413 (100.0%)
+  [B. Disease Grading/2. Groundtruths/b. IDRiD_Disease Grading_Testing Labels.csv] Image column: 'Image name' | References: 103 | Matched: 103 (100.0%)
+  [DATAEU/Annotation_Base11.xls] Image column: 'Image name' | References: 100 | Matched: 0 (0.0%)
+  [DATAEU/Base11/Annotation_Base11.xls] Image column: 'Image name' | References: 100 | Matched: 0 (0.0%)

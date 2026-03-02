@@ -1,0 +1,19 @@
+Metric,Value
+Dataset Name,IDRiD_India
+Total Images,413
+Total Annotations,413
+Matched Images,413
+Missing Images,0
+Imbalance Ratio,6.800
+Skewness,0.047
+Kurtosis,-1.227
+Mean Width,4288.0
+Mean Height,2848.0
+Mean Aspect Ratio,1.506
+Mean Brightness,66.73
+Std Brightness,13.66
+Class 0 Count,134
+Class 1 Count,20
+Class 2 Count,136
+Class 3 Count,74
+Class 4 Count,49

@@ -1,0 +1,50 @@
+{
+  "dataset_name": "IDRiD_India",
+  "total_images": 413,
+  "total_annotations": 413,
+  "matched_images": 413,
+  "missing_images": 0,
+  "class_distribution": {
+    "3": 74,
+    "2": 136,
+    "4": 49,
+    "1": 20,
+    "0": 134
+  },
+  "class_percentages": {
+    "3": 17.91767554479419,
+    "2": 32.92978208232446,
+    "4": 11.864406779661017,
+    "1": 4.842615012106537,
+    "0": 32.445520581113804
+  },
+  "imbalance_ratio": 6.8,
+  "skewness": 0.04701030701714042,
+  "kurtosis": -1.2273464163913916,
+  "image_statistics": {
+    "mean_width": 4288.0,
+    "mean_height": 2848.0,
+    "std_width": 0.0,
+    "std_height": 0.0,
+    "min_width": 4288,
+    "max_width": 4288,
+    "min_height": 2848,
+    "max_height": 2848,
+    "mean_aspect_ratio": 1.50561797752809,
+    "std_aspect_ratio": 2.220446049250313e-16
+  },
+  "brightness_statistics": {
+    "mean_brightness": 66.73323331318612,
+    "std_brightness": 13.663591136902884,
+    "median_brightness": 67.87693085223461,
+    "min_brightness": 24.747287308192185,
+    "max_brightness": 96.57891568317122
+  },
+  "configuration": {
+    "images_path": "datasets/B. Disease Grading/1. Original Images/a. Training Set",
+    "labels_path": "datasets/B. Disease Grading/2. Groundtruths/a. IDRiD_Disease Grading_Training Labels.csv",
+    "image_column": "Image name",
+    "label_column": "Retinopathy grade",
+    "image_extension": ".jpg"
+  }
+}

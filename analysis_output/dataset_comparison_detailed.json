@@ -1,0 +1,63 @@
+{
+  "IDRiD_India": {
+    "total_images": 413,
+    "class_distribution": {
+      "3": 74,
+      "2": 136,
+      "4": 49,
+      "1": 20,
+      "0": 134
+    },
+    "imbalance_ratio": 6.8,
+    "skewness": 0.04701030701714042,
+    "image_stats": {
+      "mean_width": 4288.0,
+      "mean_height": 2848.0,
+      "std_width": 0.0,
+      "std_height": 0.0,
+      "min_width": 4288,
+      "max_width": 4288,
+      "min_height": 2848,
+      "max_height": 2848,
+      "mean_aspect_ratio": 1.50561797752809,
+      "std_aspect_ratio": 2.220446049250313e-16
+    },
+    "brightness_stats": {
+      "mean_brightness": 66.73323331318612,
+      "std_brightness": 13.663591136902884,
+      "median_brightness": 67.87693085223461,
+      "min_brightness": 24.747287308192185,
+      "max_brightness": 96.57891568317122
+    }
+  },
+  "DATAEU_Europe": {
+    "total_images": 100,
+    "class_distribution": {
+      "3": 44,
+      "0": 32,
+      "1": 13,
+      "2": 11
+    },
+    "imbalance_ratio": 4.0,
+    "skewness": -0.2134478881323845,
+    "image_stats": {
+      "mean_width": 2240.0,
+      "mean_height": 1488.0,
+      "std_width": 0.0,
+      "std_height": 0.0,
+      "min_width": 2240,
+      "max_width": 2240,
+      "min_height": 1488,
+      "max_height": 1488,
+      "mean_aspect_ratio": 1.5053763440860215,
+      "std_aspect_ratio": 0.0
+    },
+    "brightness_stats": {
+      "mean_brightness": 37.21622582745295,
+      "std_brightness": 6.199695371801832,
+      "median_brightness": 36.401858618951614,
+      "min_brightness": 22.07008088517665,
+      "max_brightness": 54.41805755568356
+    }
+  }
+}
